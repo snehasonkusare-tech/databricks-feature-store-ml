@@ -1,0 +1,7 @@
+{
+  "host": "https://<your-databricks-workspace-url>",
+  "token": "dapi-<your-token>",
+  "cluster_id": "<your-cluster-id>",
+  "s3_base": "s3://your-bucket/feature_proj",
+  "db": "feature_repo"
+}
